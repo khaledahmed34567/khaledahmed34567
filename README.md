@@ -60,7 +60,7 @@
   <img src="assets/skills.svg" alt="المهارات في أربع مجموعات" width="100%">
 </p>
 
-اللغات: **Python · JavaScript · Java · C · SQL · HTML/CSS · Bash** — وشغل عملي على Linux وAWS وCI/CD.
+اللغات: **Python · JavaScript · Java · C · SQL · HTML/CSS · Bash** — وشغل عملي على Linux وAWS وCI/CD
 
 ### التركيز
 
