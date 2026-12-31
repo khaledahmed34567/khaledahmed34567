@@ -20,10 +20,6 @@
 
 ### مشاريع أخرى
 
-<a href="https://raqibclub.cv"><img src="assets/card-raqib.png" alt="رقيب — نادي الأمن السيبراني" width="100%"></a>
-
-<a href="https://raqeem.qd.je"><img src="assets/card-raqeem.png" alt="رقيم — متجر إكسسوارات اللابتوب" width="100%"></a>
-
 <a href="https://orca.tabshark.cv"><img src="assets/card-orca.png" alt="Orca — لغة برمجة" width="100%"></a>
 
 | المشروع | إيه هو |
