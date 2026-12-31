@@ -1,36 +1,28 @@
 <p align="center">
-  <img src="assets/header.png" alt="Khaled Ahmed, cybersecurity and software developer" width="100%">
+  <img src="poster.png" alt="khaledahmed34567: khaledahmed34567" width="100%">
 </p>
 
-<p align="center">
-  <img src="assets/band.svg" alt="" width="100%">
-</p>
+<div dir="rtl">
+
+# khaledahmed34567
 
 I build security and web software. My focus is network security, ethical hacking and applied AI.
 
 ### What I build
 
-<a href="https://tabshark.cv"><img src="assets/card-tabshark.png" alt="TabShark, a packet analyzer for Windows and the web" width="100%"></a>
+<a href="https://tabshark.cv"></a>
 
-<a href="https://qodwaapp.com"><img src="assets/card-qodwa.png" alt="قدوة, stories of the Companions and the Prophets" width="100%"></a>
+<a href="https://qodwaapp.com"></a>
 
-<a href="https://khaled3hmed.me"><img src="assets/card-portfolio.png" alt="The portfolio site and its CV" width="100%"></a>
+<a href="https://khaled3hmed.me"></a>
 
 ### Try TabShark for a week
 
-<a href="https://api-v1.tabshark.cv/invite/d686c06ed6de66b3f0629405?lang=en"><img src="assets/ticket.svg" alt="7 days of Plus, on us" width="100%"></a>
+<a href="https://api-v1.tabshark.cv/invite/d686c06ed6de66b3f0629405?lang=en"></a>
 
 ### About me, typed out
 
-<p align="center">
-  <img src="assets/about-code.svg" alt="About me in Java and in Python" width="100%">
-</p>
-
 ### Skills
-
-<p align="center">
-  <img src="assets/skills.svg" alt="Skills, in four groups" width="100%">
-</p>
 
 ### Focus
 
@@ -60,3 +52,5 @@ Ambassador for CyberHx · Ambassador for Beyond the Prompt 2027
 <a href="https://tabshark.cv"><b>TabShark</b></a> ·
 <a href="https://qodwaapp.com"><b>قدوة</b></a>
 </p>
+
+</div>
