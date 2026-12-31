@@ -1,50 +1,88 @@
 <p align="center">
-  <img src="poster.png" alt="khaledahmed34567: khaledahmed34567" width="100%">
+  <img src="assets/header.png" alt="Khaled Ahmed, cybersecurity and software developer" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/band.svg" alt="" width="100%">
 </p>
 
 <div dir="rtl">
 
-# khaledahmed34567
+بابني برمجيات أمن وشبكات وويب. تركيزي على أمن الشبكات، والاختراق الأخلاقي، والذكاء الاصطناعي التطبيقي.
 
-I build security and web software. My focus is network security, ethical hacking and applied AI.
+### ما أقوم ببنائه
 
-### What I build
+<a href="https://tabshark.cv"><img src="assets/card-tabshark.png" alt="TabShark — محلل حزم للويندوز والويب" width="100%"></a>
 
-<a href="https://tabshark.cv"></a>
+<a href="https://qodwaapp.com"><img src="assets/card-qodwa.png" alt="قدوة — قصص الصحابة والأنبياء" width="100%"></a>
 
-<a href="https://qodwaapp.com"></a>
+<a href="https://khaled3hmed.me"><img src="assets/card-portfolio.png" alt="الموقع الشخصي والسيرة الذاتية" width="100%"></a>
 
-<a href="https://khaled3hmed.me"></a>
+### مشاريع أخرى
 
-### Try TabShark for a week
+<a href="https://raqibclub.cv"><img src="assets/card-raqib.png" alt="رقيب — نادي الأمن السيبراني" width="100%"></a>
 
-<a href="https://api-v1.tabshark.cv/invite/d686c06ed6de66b3f0629405?lang=en"></a>
+<a href="https://raqeem.qd.je"><img src="assets/card-raqeem.png" alt="رقيم — متجر إكسسوارات اللابتوب" width="100%"></a>
 
-### About me, typed out
+<a href="https://orca.tabshark.cv"><img src="assets/card-orca.png" alt="Orca — لغة برمجة" width="100%"></a>
 
-### Skills
+| المشروع | إيه هو |
+| --- | --- |
+| [سرمد](https://github.com/khaledahmed34567/s3rmad) | منصة كورسات عربية في هندسة البرمجيات والأمن السيبراني |
+| [د. وائل](https://github.com/khaledahmed34567/dr.wael) | منصة تعليمية للطب البيطري: كورسات ومحاضرات ومهام وتقدّم |
+| [مدينة المبرمج الصغير](https://littelcodercity.qd.je) | ألعاب ومدونة لتعليم الأطفال الماوس والكيبورد والبرمجة، من غير إعلانات |
+| [Eng. Omar Tareeq](https://omartareeq.qd.je) | منصة لتعلم الرياضيات: مسارات وكورسات واختبارات |
+| [Aether](https://404error.qd.je) | منصة تواصل اجتماعي عربية للمبرمجين: منشورات ورسائل وغرفة برمجة |
+| [ملف مقفول](https://github.com/khaledahmed34567/melafmaqfoul) | متجر ألعاب جريمة ورقية تفاعلية، بنسخة ورقية ونسخة PDF |
+| [Capo](https://github.com/khaledahmed34567/capo) | لعبة تحقيق وجريمة جماعية أونلاين بالعربي: غرف وجولات وتصويت |
+| [Mr. Abdulrahim Hassan](https://github.com/khaledahmed34567/mrabdo) | منصة لتعليم اللغة الإنجليزية، بحساب لولي الأمر |
+| [OmniRoute](https://github.com/khaledahmed34567/OmniRout3) | لوحة إدارة المستخدمين والصلاحيات، مع تصدير CSV |
 
-### Focus
+وأكثر من ٤٠ مستودعًا على [GitHub](https://github.com/khaledahmed34567?tab=repositories): منصات تعليمية، ومتاجر، وأدوات أندرويد وسطح مكتب، وواجهات API.
+
+### جرّب TabShark لمدة أسبوع
+
+<a href="https://api-v1.tabshark.cv/invite/d686c06ed6de66b3f0629405?lang=en"><img src="assets/ticket.svg" alt="٧ أيام Plus مجانًا على TabShark" width="100%"></a>
+
+### نبذة عني، مكتوبة
+
+مكتوبة مرتين: مرة بـJava ومرة بـPython.
+
+<p align="center">
+  <img src="assets/about-code.svg" alt="نبذة عني مكتوبة بكود Java وبكود Python" width="100%">
+</p>
+
+### المهارات
+
+٢٨ مهارة من الـCV، في أربع مجموعات:
+
+<p align="center">
+  <img src="assets/skills.svg" alt="المهارات في أربع مجموعات" width="100%">
+</p>
+
+اللغات: **Python · JavaScript · Java · C · SQL · HTML/CSS · Bash** — وشغل عملي على Linux وAWS وCI/CD.
+
+### التركيز
 
 | | |
 | --- | --- |
-| **Network security** | Packet and traffic analysis, protocol decoding, incident response |
-| **Ethical hacking** | Penetration testing with Kali Linux, Metasploit, web application security |
-| **Applied AI** | Secure design for AI systems, and AI inside the tools I build |
+| **أمن الشبكات** | تحليل الحزم والترافيك، فك البروتوكولات، الاستجابة للحوادث |
+| **الاختراق الأخلاقي** | اختبار الاختراق بـKali Linux وMetasploit، وأمن تطبيقات الويب |
+| **الذكاء الاصطناعي التطبيقي** | تصميم آمن لأنظمة الـAI، وAI جوه الأدوات اللي بابنيها |
 
-### Certificates
+### الشهادات
 
-12 certificates from 10 issuers, including IBM, Cisco, ISC2, AWS, Packt, Coursera, DataCamp and the University of Colorado Boulder.
+١٢ شهادة من ١٠ جهات، منها IBM وCisco وISC2 وAWS وPackt وCoursera وEdureka.
 
-### Ambassador
+### سفير
 
-Ambassador for CyberHx · Ambassador for Beyond the Prompt 2027
+سفير لـ **CyberHx** · وسفير لـ **Beyond the Prompt 2027**
 
-### Find me
+### ابحث عني
 
 <p>
-<a href="https://khaled3hmed.me"><b>Portfolio</b></a> ·
-<a href="https://khaled3hmed.me/cv-ats.pdf"><b>CV</b></a> ·
+<a href="https://khaled3hmed.me"><b>الموقع</b></a> ·
+<a href="https://khaled3hmed.me/cv-ats.pdf"><b>السيرة الذاتية</b></a> ·
 <a href="https://www.linkedin.com/in/khaled-ahmed-abdelrazek"><b>LinkedIn</b></a> ·
 <a href="https://github.com/khaledahmed34567"><b>GitHub</b></a> ·
 <a href="https://www.instagram.com/progkhaledahmed"><b>Instagram</b></a> ·
