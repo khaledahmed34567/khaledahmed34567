@@ -24,17 +24,8 @@
 
 | المشروع | إيه هو |
 | --- | --- |
-| [سرمد](https://github.com/khaledahmed34567/s3rmad) | منصة كورسات عربية في هندسة البرمجيات والأمن السيبراني |
-| [د. وائل](https://github.com/khaledahmed34567/dr.wael) | منصة تعليمية للطب البيطري: كورسات ومحاضرات ومهام وتقدّم |
 | [مدينة المبرمج الصغير](https://littelcodercity.qd.je) | ألعاب ومدونة لتعليم الأطفال الماوس والكيبورد والبرمجة، من غير إعلانات |
-| [Eng. Omar Tareeq](https://omartareeq.qd.je) | منصة لتعلم الرياضيات: مسارات وكورسات واختبارات |
-| [Aether](https://404error.qd.je) | منصة تواصل اجتماعي عربية للمبرمجين: منشورات ورسائل وغرفة برمجة |
-| [ملف مقفول](https://github.com/khaledahmed34567/melafmaqfoul) | متجر ألعاب جريمة ورقية تفاعلية، بنسخة ورقية ونسخة PDF |
-| [Capo](https://github.com/khaledahmed34567/capo) | لعبة تحقيق وجريمة جماعية أونلاين بالعربي: غرف وجولات وتصويت |
-| [Mr. Abdulrahim Hassan](https://github.com/khaledahmed34567/mrabdo) | منصة لتعليم اللغة الإنجليزية، بحساب لولي الأمر |
-| [OmniRoute](https://github.com/khaledahmed34567/OmniRout3) | لوحة إدارة المستخدمين والصلاحيات، مع تصدير CSV |
 
-وأكثر من ٤٠ مستودعًا على [GitHub](https://github.com/khaledahmed34567?tab=repositories): منصات تعليمية، ومتاجر، وأدوات أندرويد وسطح مكتب، وواجهات API.
 
 ### جرّب TabShark لمدة أسبوع
 
