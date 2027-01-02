@@ -109,9 +109,9 @@ def hero(m):
     q, y = para(lede, x, y + 36, W - 2 * x if m else 590, 'r', 20 if m else 19.5); b += q
     def card(a, c, x, y, r, fill, c1, c2, sh, w=232): return f'<g transform="rotate({r} {x+w/2} {y+36})"><rect x="{x+7}" y="{y+7}" width="{w}" height="74" fill="{sh}"/><rect x="{x}" y="{y}" width="{w}" height="74" fill="{fill}"/>' + t(a, x + 18, y + 30, 'r', 15, c1) + t(c, x + 18, y + 55, 'b', 18, c2) + '</g>'
     if m:
-        y += 6; b += man('hello', 34, y, 300) + say('Hi, I’m Khaled. Welcome!', 190, y + 6, 16) + card('Campus Ambassador', 'CyberHx', 214, y + 92, -2.5, TEXT, '#33415c', '#0b1220', BLUE, 218) + card('Campus Ambassador', 'Beyond the Prompt 2027', 214, y + 190, 2, BLUE, '#dbe7ff', '#fff', LINE, 230); y += 300; bot = y + 2
+        y += 6; b += man('hello', 34, y, 300) + say('Hi, I’m Khaled. Welcome!', 190, y + 6, 16) + card('Campus Ambassador', 'CyberHx', 214, y + 92, -2.5, TEXT, '#33415c', '#0b1220', BLUE, 218) + card('Campus Ambassador', 'Beyond the Prompt 2027', 214, y + 190, 2, BLUE, '#dbe7ff', '#fff', LINE, 240); y += 300; bot = y + 2
     else:
-        b += say('Hi, I’m Khaled. Welcome!', 716, 36, 17, False) + man('hello', 752, 92, 300) + card('Campus Ambassador', 'CyberHx', 716, 384, -2.5, TEXT, '#33415c', '#0b1220', BLUE) + card('Campus Ambassador', 'Beyond the Prompt 2027', 722, 470, 2, BLUE, '#dbe7ff', '#fff', LINE); bot = max(y + 14, 566)
+        b += say('Hi, I’m Khaled. Welcome!', 716, 36, 17, False) + man('hello', 752, 92, 300) + card('Campus Ambassador', 'CyberHx', 716, 384, -2.5, TEXT, '#33415c', '#0b1220', BLUE, 240) + card('Campus Ambassador', 'Beyond the Prompt 2027', 722, 470, 2, BLUE, '#dbe7ff', '#fff', LINE, 240); bot = max(y + 14, 566)
     wy = bot + 30; cells = ''; step = (W - 2 * x) / 6
     for i, c in enumerate('KHALED'):
         cx = x + i * step; cells += f'<path d="M{cx:.0f} {wy+62}v46" stroke="{LINE}" stroke-width="2"/>' + t(c, cx + 9, wy + 84, 'px', 26) + t(f'0x{ord(c):02x}' + ('' if m else ' ' + format(ord(c), '08b')), cx + 9, wy + 105, 'm', 13 if m else 13.5, MUTED)
@@ -158,10 +158,10 @@ def project(key, title, text, tags, cta, art, m, logo=None):
 def poster(f): return lambda x, y, w, h, m: (pic(f, x, y, w, h, 1120), '')
 
 def orca_art(x, y, w, h, m):
-    z = 15.5 if m else 17.5; K, S, N = SOFT, '#8be0b4', TEXT
+    z = 15 if m else 17.5; K, S, N = SOFT, '#8be0b4', TEXT
     L = [[('let ', K), ('sizes = [n * ', N), ('100', S), (' for ', K), ('n ', N), ('in ', K), ('1..5', S), (' if ', K), ('n != ', N), ('3', S), (']', N)], [('say ', K), ('"${sizes.sum():,} bytes"', S)], [('say ', K), ('2 ** 100', N)]]
     O = ['1,200 bytes', '1267650600228229401496703205376']
-    px, py = x + 28, y + (40 if m else 56); z0 = 46 if m else 64; o = t('ORCA', px, py + z0 * .5, 'px', z0); yy = py + z0 * .5 + (44 if m else 58); css = ''; lh = z * 1.75; n = 0
+    px, py = x + 28, y + (34 if m else 56); z0 = 46 if m else 64; o = t('ORCA', px, py + z0 * .5, 'px', z0); yy = py + z0 * .5 + (40 if m else 58); css = ''; lh = z * (1.6 if m else 1.75); n = 0
     def line(body, yy, n, steps): return f'<g class="gh">{body}</g><g class="ty" style="animation-delay:{n:.1f}s;animation-timing-function:steps({steps})">{body}</g>'
     for l in L:
         cx, body = px, ''
@@ -174,7 +174,7 @@ def orca_art(x, y, w, h, m):
 def qodwa_art(x, y, w, h, m):
     i = Image.open(OUT + '/../tools/qodwa-word.png') if os.path.exists(OUT + '/../tools/qodwa-word.png') else None
     b = io.BytesIO(); i.save(b, 'WEBP', lossless=True); ww = min(w - 90, 400); hh = ww * i.height / i.width; cy = y + h * .56
-    stars = ''.join(f'<path class="st" style="animation-delay:{k*.37%3:.2f}s" d="M{x+18+(w-40)*((k*.618+k*k*.031)%1):.0f} {y+14+h*.3*((k*.377+k*k*.013)%1):.0f}l1.500 5l5 1.500l-5 1.500l-1.500 5l-1.500 -5l-5 -1.500l5 -1.500z" fill="#f3d9a4"/>' for k in range(20))
+    stars = ''.join(f'<path class="st" style="animation-delay:{k*.37%3:.2f}s" d="M{x+18+(w-150)*((k*.618+k*k*.031)%1):.0f} {y+14+h*.3*((k*.377+k*k*.013)%1):.0f}l1.500 5l5 1.500l-5 1.500l-1.500 5l-1.500 -5l-5 -1.500l5 -1.500z" fill="#f3d9a4"/>' for k in range(20))
     # a desert night behind the word: two dunes and a crescent
     d = f'<defs><clipPath id="qa"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath><linearGradient id="qs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1122"/><stop offset="1" stop-color="#2a1a2b"/></linearGradient></defs><g clip-path="url(#qa)"><rect x="{x}" y="{y}" width="{w}" height="{h}" fill="url(#qs)"/>{stars}<path d="M{x+w-92} {y+34}a30 30 0 1 0 22 50a24 24 0 1 1 -22 -50z" fill="#f3d9a4"/><path d="M{x} {y+h*.8}C{x+w*.2} {y+h*.66} {x+w*.35} {y+h*.7} {x+w*.5} {y+h*.8}S{x+w*.85} {y+h*.92} {x+w} {y+h*.76}V{y+h}H{x}z" fill="#3b2030"/><path d="M{x} {y+h*.94}C{x+w*.3} {y+h*.78} {x+w*.6} {y+h*.98} {x+w} {y+h*.86}V{y+h}H{x}z" fill="#562a33"/></g>'
     return d + f'<image x="{x+(w-ww)/2:.0f}" y="{cy-hh/2-14:.0f}" width="{ww}" height="{hh:.0f}" href="{b64(b.getvalue(),"image/webp")}"/>', '.st{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}'
@@ -205,7 +205,7 @@ def about(m):
         y += lh
     ox, oy, ow = (32, y + 34, 416) if m else (632, 92, 330); n += .4
     c = f'<g class="ou" style="animation-delay:{n:.2f}s">' + t('$ python about.py', ox, oy, 'm', z, '#6b7d99') + '</g>'; yy = oy + 34; n += .5
-    for l in out: q, yy = para(l, ox, yy, ow, 'r', 18, TEXT, 1.5); c += f'<g class="ou" style="animation-delay:{n:.2f}s">{q}</g>'; n += .35; yy += 9
+    for l in out: q, yy = para(l, ox, yy, ow, 'r', 18, TEXT, 1.5); c += f'<g class="gh">{q}</g><g class="ou" style="animation-delay:{n:.2f}s">{q}</g>'; n += .35; yy += 9
     H = (yy + 30) if m else y + 22
     f = box(8, 8, W - 24, H - 24, PANEL, LINE, LINE) + (f'<rect x="9" y="{y+2:.0f}" width="{W-26}" height="{H-y-19:.0f}" fill="#05080e"/><path d="M8 {y+2:.0f}H{W-16}" stroke="{LINE}" stroke-width="2"/>' if m else f'<rect x="608" y="9" width="375" height="{H-26:.0f}" fill="#05080e"/><path d="M608 8V{H-16:.0f}" stroke="{LINE}" stroke-width="2"/>') + f'<path d="M8 54H{W-16 if m else 608}" stroke="{LINE}" stroke-width="2"/><rect x="9" y="9" width="128" height="44" fill="#05080e"/><path d="M9 54h128" stroke="{ACC}" stroke-width="4"/>' + t('about.py', 32, 37, 'm', 17)
     cur = f'<rect class="cu" x="{ox}" y="{yy-8:.0f}" width="10" height="19" fill="{SOFT}"/>'
@@ -261,7 +261,7 @@ def skills(m):
 def talk(m):
     W = 480 if m else 1000; css = LET
     if m: b = name("LET’S", 32, 88, 84, 0) + name('TALK', 32, 160, 84, 5) + t('Short messages are best.', 32, 200, 'r', 19, MUTED) + t('contact@khaled3hmed.me', 32, 240, 'b', 23, SOFT) + man('mail', 24, 262, 240) + say('I’ll reply by email.', 268, 330, 17); H = 530
-    else: b = name("LET’S TALK", 40, 110, 108, 0) + t('Short messages are best. Add a link if there is something to look at.', 42, 158, 'r', 19, MUTED) + t('contact@khaled3hmed.me', 42, 206, 'b', 28, SOFT) + man('mail', 740, 24, 236); H = 290
+    else: b = name("LET’S TALK", 40, 110, min(108, 660 / width("LET’S TALK", "px", 1)), 0) + t('Short messages are best. Add a link if there is something to look at.', 42, 158, 'r', 19, MUTED) + t('contact@khaled3hmed.me', 42, 206, 'b', 28, SOFT) + man('mail', 740, 24, 236); H = 290
     save('talk' + m, W, H, box(8, 8, W - 24, H - 24, PANEL, LINE, BLUE) + b, css)
 
 def button(key, label, main=False):
